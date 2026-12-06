@@ -205,7 +205,7 @@ class OptionsManager {
             // Trigger download
             const a = document.createElement('a');
             a.href = url;
-            a.download = `ai-resource-directory-backup-${new Date().toISOString()}.json`;
+            a.download = `ai-resourcehub-ai-backup-${new Date().toISOString()}.json`;
             document.body.appendChild(a);
             a.click();
             document.body.removeChild(a);

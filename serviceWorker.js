@@ -40,7 +40,7 @@
  */
 
 // Cache name with version
-const CACHE_NAME = 'ai-resource-directory-v1';
+const CACHE_NAME = 'ai-resourcehub-ai-v1';
 
 // Resources to cache
 const CACHED_RESOURCES = [

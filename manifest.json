@@ -90,7 +90,7 @@
     "matches": ["<all_urls>"]
   }],
   "author": "AI Resource Directory Team",
-  "homepage_url": "https://github.com/yourusername/ai-resource-directory",
+  "homepage_url": "https://github.com/yourusername/ai-resourcehub-ai",
   "minimum_chrome_version": "88",
   "offline_enabled": true,
   "options_page": "options.html"
